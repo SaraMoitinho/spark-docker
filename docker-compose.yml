@@ -1,0 +1,9 @@
+services:
+  spark:
+    build: .
+    container_name: spark-local
+    ports:
+      - "4040:4040"
+    volumes:
+      - .:/app
+    tty: true
